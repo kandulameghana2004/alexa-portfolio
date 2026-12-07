@@ -1,10 +1,10 @@
-#Alexa - Personal Portfolio Website
+Alexa - Personal Portfolio Website
 
-#Project Overview
+Project Overview
 
 This is a professional and responsive personal portfolio website created for a fictional frontend web developer named Alexa. It showcases profile information, technical skills, sample projects, and contact details through a clean and user-friendly design.
 
-#Features
+Features
 
 - Professional home page with a hero section.
 - About page with profile information.
@@ -14,13 +14,13 @@ This is a professional and responsive personal portfolio website created for a f
 - Responsive layout for different screen sizes.
 - Simple JavaScript form validation and interaction.
 
-#Technologies Used
+Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 
-#Project Structure
+Project Structure
 
 ```text
 portfolio-website/
@@ -40,7 +40,7 @@ portfolio-website/
 └── README.md
 ```
 
-#How to Run the Project
+How to Run the Project
 
 1. Download or clone this repository.
 2. Open the project folder in Visual Studio Code.
